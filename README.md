@@ -34,6 +34,15 @@ I build production AI systems: retrieval pipelines, agent workflows, and the bac
 brew install --cask finjineersdev/tap/opensweep   # try OpenSweep
 ```
 
+## Open-source contributions
+
+Merged fixes and features in other people's projects:
+
+- [**LEANN**](https://github.com/StarTrail-org/LEANN) (13.8k★): [rebuild indexes built from individual files](https://github.com/StarTrail-org/LEANN/pull/482)
+- [**trafilatura**](https://github.com/adbar/trafilatura) (7.2k★): [filter sitemap entries by modification date](https://github.com/adbar/trafilatura/pull/1192)
+- [**chunkhound**](https://github.com/chunkhound/chunkhound) (1.4k★): [keep large Go files linear in parse time](https://github.com/chunkhound/chunkhound/pull/578)
+- [**MacSai**](https://github.com/iliyami/MacSai): [show download and upload speed in the menu bar](https://github.com/iliyami/MacSai/pull/277)
+
 ## Tech stack
 
 **AI / LLM:** LangChain · RAG · AI agents · OpenAI API · Anthropic Claude API · embeddings & vector search · prompt engineering · LLM evals<br>
